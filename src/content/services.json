@@ -1,0 +1,23 @@
+{
+  "commissionStatus": "Closed",
+  "services": [
+    {
+      "index": "01",
+      "name": "MV Covers & PVs",
+      "scope": "Dynamic animated music videos, kinetic typography, compositing, and VFX.",
+      "outputFormat": "1080p / 4K 60FPS"
+    },
+    {
+      "index": "02",
+      "name": "Stinger Transitions",
+      "scope": "Custom branded stream wipe animations with synced SFX.",
+      "outputFormat": "WebM (Alpha) / MOV"
+    },
+    {
+      "index": "03",
+      "name": "Stream Asset Packs",
+      "scope": "Full VTuber overlay bundles, alerts, schedules, and social templates.",
+      "outputFormat": "PNG / WebM / PSD"
+    }
+  ]
+}

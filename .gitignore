@@ -1,0 +1,13 @@
+node_modules
+dist
+.vercel
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
+
+# Raw source assets already optimized inside public/
+bg alpha.png
+alvi event wfest without crowd.png
+Logo.png

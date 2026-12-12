@@ -1,0 +1,83 @@
+{
+  "competencies": [
+    {
+      "field": "Sensors & Actuators",
+      "focusAreas": "Transducers, signal conditioning, interfacing",
+      "level": 12,
+      "maxLevel": 14
+    },
+    {
+      "field": "Signal Processing",
+      "focusAreas": "Discrete signals, spectral analysis, filters",
+      "level": 10,
+      "maxLevel": 14
+    },
+    {
+      "field": "Electronics",
+      "focusAreas": "Analog/digital circuit design, micro-electronics",
+      "level": 10,
+      "maxLevel": 14
+    },
+    {
+      "field": "Image Processing",
+      "focusAreas": "Computer vision, spatial operations, feature extraction",
+      "level": 10,
+      "maxLevel": 14
+    },
+    {
+      "field": "Control Systems",
+      "focusAreas": "Feedback loops, state-space, PID controllers",
+      "level": 5,
+      "maxLevel": 14
+    },
+    {
+      "field": "Telecommunications",
+      "focusAreas": "Transmission media, network fundamentals, modulation",
+      "level": 5,
+      "maxLevel": 14
+    }
+  ],
+  "toolGroups": [
+    {
+      "group": "Embedded & Control Systems",
+      "track": "engineering",
+      "tools": [
+        "ESP32",
+        "Arduino",
+        "MATLAB",
+        "Simulink"
+      ]
+    },
+    {
+      "group": "Programming & Computer Vision",
+      "track": "engineering",
+      "tools": [
+        "Python",
+        "C++",
+        "C",
+        "OpenCV",
+        "Java",
+        "HTML5"
+      ]
+    },
+    {
+      "group": "Creative & Post-Production",
+      "track": "creative",
+      "tools": [
+        "Premiere Pro",
+        "After Effects",
+        "Photoshop",
+        "Vegas Pro"
+      ]
+    },
+    {
+      "group": "Development Environment",
+      "track": "neutral",
+      "tools": [
+        "Git",
+        "GitHub",
+        "VS Code"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "dompetku",
+    "title": "Dompetku",
+    "category": "engineering",
+    "summary": "Sistem pengelola keuangan dengan arsitektur multi-agent system.",
+    "url": "https://github.com/AruviUwU/Dompetku",
+    "platform": "GitHub",
+    "domainLabel": "Multi-Agent System"
+  },
+  {
+    "id": "airani-iofi-intro",
+    "title": "Airani Iofi Stream Intro",
+    "category": "creative",
+    "summary": "Fan intro loop (fantro loop) untuk kebutuhan opening stream Airani Iofi.",
+    "url": "https://drive.google.com/file/d/1-SKzGYS8D_N8elZlNgD93FoDJxAjyfdb/view?usp=sharing",
+    "platform": "Google Drive",
+    "domainLabel": "VTuber Stream Loop"
+  },
+  {
+    "id": "smartparking",
+    "title": "SmartParking",
+    "category": "engineering",
+    "summary": "Sistem pendeteksi slot parkir kosong menggunakan teknik image processing.",
+    "url": "https://github.com/AruviUwU/AI_TE01_04",
+    "platform": "GitHub",
+    "domainLabel": "Image Processing",
+    "statusNote": "In Progress (repository masih dalam tahap penyempurnaan)"
+  },
+  {
+    "id": "after-movie-kef26",
+    "title": "After Movie KEF26",
+    "category": "creative",
+    "summary": "Video dokumentasi after movie untuk acara Karawang Edu Fair 2026.",
+    "url": "https://www.instagram.com/p/DUct13QE8k2/",
+    "platform": "Instagram",
+    "domainLabel": "Event After Movie"
+  },
+  {
+    "id": "skincare-analyzer",
+    "title": "Skincare Analyzer",
+    "category": "engineering",
+    "summary": "Aplikasi web yang memanfaatkan teknologi Deep Learning untuk menganalisis kondisi kulit wajah secara otomatis.",
+    "url": "https://github.com/AruviUwU/Mori-Bot",
+    "platform": "GitHub",
+    "domainLabel": "Deep Learning Web App",
+    "repoLinkNotice": "Tautan repository saat ini mengikuti link yang tercatat (perlu pembaruan URL repo khusus jika berbeda dari Mori-Bot)."
+  },
+  {
+    "id": "videotron-kef26",
+    "title": "VideoTron KEF26",
+    "category": "creative",
+    "summary": "Konten visual VideoTron untuk promosi acara Karawang Edu Fair 2026.",
+    "url": "https://drive.google.com/file/d/1-B9eRP_vjV-9iPWz6Kl3Fuxo3G1SQRFd/view?usp=sharing",
+    "platform": "Google Drive",
+    "domainLabel": "Event Motion Graphics"
+  },
+  {
+    "id": "mori-bot",
+    "title": "Mori Bot",
+    "category": "engineering",
+    "summary": "Chatbot Discord interaktif yang dirancang sebagai teman ngobrol di server.",
+    "url": "https://github.com/AruviUwU/Mori-Bot",
+    "platform": "GitHub",
+    "domainLabel": "Discord Chatbot"
+  }
+]
